@@ -1,0 +1,24 @@
+body{
+    background-color: #F2EFE5;
+    
+}
+.form_url{
+    position: absolute;
+    top: 40%;
+    left: 30%;
+}
+#form_text{
+    height: 50px;
+    width: 300px;
+    border-radius: 20px;
+    margin-left: 100px;
+}
+#form_button{
+    height: 50px;
+    border-radius: 20px;
+    background-color: #40A2E3;
+}
+.h1_home{
+    margin-bottom: 70px;
+    /* margin-right: 100px; */
+}
